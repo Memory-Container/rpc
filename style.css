@@ -1,0 +1,34 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Roboto";
+}
+html, body {
+    height: 100%;
+}
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button.choice {
+    padding: 8px;
+    font-size: 18px;
+}
+.choicesContainer {
+    font-size: 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.result {
+    display: none;
+    flex-direction: column; 
+    gap: 32px; 
+    align-items: center;
+}
+#user, #bot {
+    font-size: 30px;
+}
